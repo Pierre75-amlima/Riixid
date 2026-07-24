@@ -1,35 +1,37 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Sparkles, Megaphone, PenTool, Rocket } from "lucide-react";
+import { Sparkles, Code, Palette, Megaphone, Zap, BookOpen } from "lucide-react";
 
 export const Route = createFileRoute("/agence")({
   head: () => ({
     meta: [
-      { title: "L'agence — Creativpills" },
-      { name: "description", content: "L'agence créative de Creativpills accompagne les marques audacieuses : stratégie, campagnes publicitaires, contenus et social media." },
-      { property: "og:title", content: "L'agence — Creativpills" },
-      { property: "og:description", content: "Stratégie, campagnes, contenus. Nous imaginons pour les marques audacieuses." },
+      { title: "Riixid — Services digitaux et branding" },
+      { name: "description", content: "Riixid conçoit des solutions digitales, des identités visuelles et des automations sur mesure pour accélérer la croissance de ses clients." },
+      { property: "og:title", content: "Riixid — Services digitaux et branding" },
+      { property: "og:description", content: "UX/UI, développement, branding, automatisation et conseil pour startups, entreprises et entrepreneurs." },
     ],
   }),
   component: AgencePage,
 });
 
 const services = [
-  { icon: Sparkles, title: "Stratégie créative", desc: "Positionnement, plateforme de marque et concepts qui sortent du lot." },
-  { icon: Megaphone, title: "Campagnes 360°", desc: "Publicité online, DOOH, print, social — pensées pour marquer les esprits." },
-  { icon: PenTool, title: "Direction artistique", desc: "Identité visuelle, design éditorial et création de contenus originaux." },
-  { icon: Rocket, title: "Social & influence", desc: "Formats natifs, activations et collaborations créateurs qui performent." },
+  { icon: Sparkles, title: "UX/UI Design", desc: "Conception d'interfaces web et mobiles centrées sur l'utilisateur." },
+  { icon: Code, title: "Développement digital", desc: "Sites web, applications, plateformes SaaS et outils métier sur mesure." },
+  { icon: Palette, title: "Branding & identité visuelle", desc: "Création de logos, chartes graphiques et supports de communication impactants." },
+  { icon: Megaphone, title: "Communication & contenu", desc: "Design graphique, réseaux sociaux, montage vidéo et campagnes digitales." },
+  { icon: Zap, title: "Automatisation des processus", desc: "CRM, chatbots, tunnels de vente et automatisation pour gagner en efficacité." },
+  { icon: BookOpen, title: "Conseil & formation", desc: "Accompagnement stratégique et montée en compétences des équipes." },
 ];
 
 function AgencePage() {
   return (
-    <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-24">
+    <div className="max-w-7xl mx-auto px-4 md:px-8 pb-24">
       <section className="rounded-3xl bg-primary text-primary-foreground p-8 md:p-16">
-        <span className="text-xs font-semibold uppercase tracking-widest opacity-80">Notre agence</span>
+        <span className="text-xs font-semibold uppercase tracking-widest opacity-80">Riixid</span>
         <h1 className="mt-4 text-4xl md:text-6xl font-bold leading-[1.05] max-w-3xl">
-          On imagine des idées qu'on aurait aimé voir passer sur Creativpills.
+          Nous concevons des solutions digitales qui accélèrent votre croissance.
         </h1>
         <p className="mt-6 text-lg opacity-90 max-w-2xl">
-          Née du média, notre agence conçoit des campagnes et des contenus créatifs pour les marques qui veulent être remarquées, partagées et racontées.
+          Riixid accompagne les entreprises, startups et entrepreneurs avec un accompagnement complet : UX/UI, développement, branding, contenu, automatisation et conseil.
         </p>
         <Link to="/contact" className="mt-8 inline-flex rounded-full bg-primary-foreground text-primary px-6 py-3 text-sm font-semibold hover:opacity-90">
           Travailler avec nous

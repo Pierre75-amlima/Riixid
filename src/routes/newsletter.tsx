@@ -7,10 +7,10 @@ import { subscribeNewsletter } from "@/lib/newsletter.functions";
 export const Route = createFileRoute("/newsletter")({
   head: () => ({
     meta: [
-      { title: "Newsletter — Creativpills" },
-      { name: "description", content: "Recevez chaque semaine les meilleures idées créatives, campagnes de pub et innovations design directement dans votre boîte mail." },
-      { property: "og:title", content: "Newsletter — Creativpills" },
-      { property: "og:description", content: "L'inspiration créative, chaque semaine dans votre boîte mail." },
+      { title: "Newsletter — Riixid" },
+      { name: "description", content: "Abonnez-vous aux conseils et aux études de cas Riixid pour booster votre transformation digitale." },
+      { property: "og:title", content: "Newsletter — Riixid" },
+      { property: "og:description", content: "Recevez des insights sur le design produit, le branding, l'automatisation et la croissance digitale." },
     ],
   }),
   component: NewsletterPage,
@@ -37,7 +37,7 @@ function NewsletterPage() {
   };
 
   return (
-    <div className="max-w-[900px] mx-auto px-4 md:px-8 pb-24">
+    <div className="max-w-4xl mx-auto px-4 md:px-8 pb-24">
       <section className="rounded-3xl bg-card border border-border p-8 md:p-16 text-center">
         <span className="text-xs font-semibold uppercase tracking-widest text-primary">Newsletter</span>
         <h1 className="mt-4 text-4xl md:text-6xl font-bold leading-[1.05]">

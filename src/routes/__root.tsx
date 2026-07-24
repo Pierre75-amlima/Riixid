@@ -7,10 +7,9 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "@/components/SiteHeader";
 import { FloatingNav } from "@/components/FloatingNav";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -37,9 +36,6 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   console.error(error);
   const router = useRouter();
-  useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
@@ -59,19 +55,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Creativ Pills — Média créatif & Agence de publicité" },
-      { name: "description", content: "L'actualité créative, publicitaire et design la plus inspirante du web." },
-      { property: "og:title", content: "Creativ Pills — Média créatif & Agence de publicité" },
-      { property: "og:description", content: "L'actualité créative, publicitaire et design la plus inspirante du web." },
+      { title: "Riixid — Transformation digitale, branding et automation" },
+      { name: "description", content: "Riixid accompagne les entreprises, startups et entrepreneurs dans la conception de solutions digitales, le branding et l'automatisation des processus." },
+      { property: "og:title", content: "Riixid — Transformation digitale, branding et automation" },
+      { property: "og:description", content: "Riixid conçoit des produits numériques, des identités visuelles et des automatisations qui accélèrent la croissance de ses clients." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/logo1.jpeg"},
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif&display=swap" },
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" },
     ],
   }),
   shellComponent: RootShell,
